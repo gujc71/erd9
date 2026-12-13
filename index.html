@@ -6,15 +6,7 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="icon" href="./assets/favicon-DmDQJfUZ.svg" type="image/svg+xml">
-	<script>
-		/* 테마를 CSS보다 먼저 적용해 첫 화면 깜빡임을 막는다 (src/theme.ts와 같은 규칙) */
-		(function () {
-			var choice = "system";
-			try { choice = localStorage.getItem("erd9.theme") || "system"; } catch (e) {}
-			var dark = choice === "dark" || (choice !== "light" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
-			document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
-		})();
-	</script>
+	<script src="./theme-init.js"></script>
 	<title>ERD9 - Best Database Modeling Tool</title>
   <script type="module" crossorigin src="./assets/index-Bh2odjuh.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-C-Z9Ktc0.js">
